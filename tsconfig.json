@@ -1,0 +1,14 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "target": "ES2020",
+    "types": [],
+    "lib": ["es2020", "DOM"],
+    // For nodejs:
+    "strict": true,
+    "noEmitOnError": true
+  },
+  "files": ["./src/app.ts"],
+}
